@@ -1,0 +1,29 @@
+name: Import archive
+on:
+  push:
+    paths:
+      - TRIGGER
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download archive
+        run: curl -fsSL -X POST --retry 3 -o /tmp/pkg.zip "https://temp.sh/PlPMD/merge-fruit-src.zip" && ls -la /tmp/pkg.zip
+      - name: Unpack into repo
+        run: |
+          set -e
+          mkdir -p /tmp/pkg
+          unzip -oq /tmp/pkg.zip -d /tmp/pkg
+          cp -r /tmp/pkg/. .
+          rm -f TRIGGER
+          rm -f .github/workflows/import.yml
+      - name: Commit and push
+        run: |
+          git config user.name "weilian-bot"
+          git config user.email "weilian-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "feat: import 让我再吃一口 source" || true
+          git push
