@@ -1,0 +1,273 @@
+{
+  "description": "让我再吃一小口 - 微信小游戏",
+  "appid": "wx932907e253a74d57",
+  "projectname": "merge-fruit",
+  "compileType": "game",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": false,
+    "postcss": false,
+    "minified": true,
+    "coverView": false,
+    "minifyWXML": true,
+    "compileWorklet": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": true,
+    "localPlugins": false,
+    "disableUseStrict": false,
+    "useCompilerPlugins": false,
+    "condition": false,
+    "swc": false,
+    "disableSWC": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "packOptions": {
+    "ignore": [
+      {
+        "value": "browser",
+        "type": "folder"
+      },
+      {
+        "value": "加固前备份-20261006",
+        "type": "folder"
+      },
+      {
+        "value": "code.fortify.config.json",
+        "type": "file"
+      },
+      {
+        "value": ".workbuddy",
+        "type": "folder"
+      },
+      {
+        "value": "提审材料",
+        "type": "folder"
+      },
+      {
+        "value": "project.private.config.json",
+        "type": "file"
+      },
+      {
+        "value": "simulate.js",
+        "type": "file"
+      },
+      {
+        "value": "_test_game.js",
+        "type": "file"
+      },
+      {
+        "value": "_test_physics.js",
+        "type": "file"
+      },
+      {
+        "value": "_shots.js",
+        "type": "file"
+      },
+      {
+        "value": "_bench.js",
+        "type": "file"
+      },
+      {
+        "value": "_probe_jump.js",
+        "type": "file"
+      },
+      {
+        "value": "_bless_sim.js",
+        "type": "file"
+      },
+      {
+        "value": "上线材料-必填内容.txt",
+        "type": "file"
+      },
+      {
+        "value": "上线材料-选填内容.txt",
+        "type": "file"
+      },
+      {
+        "value": "_pack.js",
+        "type": "file"
+      },
+      {
+        "value": "_smoke.js",
+        "type": "file"
+      },
+      {
+        "value": "_diag_devour.js",
+        "type": "file"
+      },
+      {
+        "value": "_diag_dropphys.js",
+        "type": "file"
+      },
+      {
+        "value": "_diag_fit.js",
+        "type": "file"
+      },
+      {
+        "value": "_make_promo.py",
+        "type": "file"
+      },
+      {
+        "value": "_make_materials.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_growth.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_friends.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_gamecenter.py",
+        "type": "file"
+      },
+      {
+        "value": "_patch_list.py",
+        "type": "file"
+      },
+      {
+        "value": "提审材料-游戏资质页.txt",
+        "type": "file"
+      },
+      {
+        "value": "兑换码-私密勿公开.txt",
+        "type": "file"
+      },
+      {
+        "value": "_sim_report.txt",
+        "type": "file"
+      },
+      {
+        "value": "README.md",
+        "type": "file"
+      },
+      {
+        "value": "上线检查清单.md",
+        "type": "file"
+      },
+      {
+        "value": "发行上线操作手册.md",
+        "type": "file"
+      },
+      {
+        "value": "_patch_block1.py",
+        "type": "file"
+      },
+      {
+        "value": "_patch_block2.py",
+        "type": "file"
+      },
+      {
+        "value": "_patch_blocktest.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_block.py",
+        "type": "file"
+      },
+      {
+        "type": "file",
+        "value": "_patch_list2.py"
+      },
+      {
+        "type": "file",
+        "value": "_counter_block2.py"
+      },
+      {
+        "type": "file",
+        "value": "_counter_merge.py"
+      },
+      {
+        "type": "file",
+        "value": "_counter_openlink.py"
+      },
+      {
+        "type": "file",
+        "value": "_patch_list3.py"
+      },
+      {
+        "type": "file",
+        "value": "_counter_invite.py"
+      },
+      {
+        "value": "_counter_stick.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_clip.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_nailong.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_ad.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_devour_stone.py",
+        "type": "file"
+      },
+      {
+        "value": "_counter_loading.py",
+        "type": "file"
+      },
+      {
+        "value": "_patch_overdrive.py",
+        "type": "file"
+      },
+      {
+        "value": "_probe_overdrive.js",
+        "type": "file"
+      },
+      {
+        "value": "_counter_overdrive.py",
+        "type": "file"
+      },
+      {
+        "value": "_patch_late_v2.py",
+        "type": "file"
+      },
+      {
+        "value": "_probe_late_v2.js",
+        "type": "file"
+      },
+      {
+        "value": "_counter_late_v2.py",
+        "type": "file"
+      },
+      {
+        "value": "_probe_roll.js",
+        "type": "file"
+      },
+      {
+        "value": "_counter_roll.py",
+        "type": "file"
+      },
+      {
+        "value": "_probe_awaken_clip.js",
+        "type": "file"
+      },
+      {
+        "value": "_counter_awaken_clip.py",
+        "type": "file"
+      }
+    ],
+    "include": []
+  },
+  "condition": {},
+  "simulatorPluginLibVersion": {},
+  "isGameTourist": false,
+  "editorSetting": {}
+}
